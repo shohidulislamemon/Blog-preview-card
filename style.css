@@ -1,0 +1,111 @@
+:root {
+    --yellow: #F4D04E;
+    --white: #FFFFFF;
+    --gray-500: #6B6B6B;
+    --gray-950: #121212;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Figtree", sans-serif;
+}
+
+body {
+    background-color: var(--yellow);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+#blog-card-container {
+    background-color: var(--white);
+    margin: 5rem auto;
+    width: 90%;
+    max-width: 376px;
+    border-radius: 8px;
+    box-shadow: 8px 8px 0 rgba(0, 0, 0, 1);
+    transition: all 0.2s ease-in;
+}
+
+#blog-card-container .image-div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem;
+}
+
+#blog-card-container .image-div img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+#blog-card-container .learing-div {
+    margin-left: 1.5rem;
+    margin-top: 0.5rem;
+}
+
+#blog-card-container .learing-div p {
+    display: inline-block;
+    color: var(--gray-950);
+    background-color: var(--yellow);
+    padding: 0.4rem 0.8rem;
+    font-weight: 800;
+    font-size: 0.875rem;
+    border-radius: 4px;
+}
+
+#blog-card-container .publish-date-div {
+    margin-top: 1rem;
+    margin-left: 1.5rem;
+}
+
+#blog-card-container .publish-date-div p {
+    font-size: 14px;
+    color: var(--gray-950);
+}
+
+#blog-card-container .heading-div h1 {
+    font-weight: 800;
+    color: var(--gray-950);
+    margin-top: 1rem;
+    font-size: 1.3rem;
+    margin-left: 1.5rem;
+    cursor: pointer;
+    transition: all 0.2s ease-in;
+}
+
+#blog-card-container .heading-div h1:hover {
+    color: var(--yellow);
+}
+
+#blog-card-container .details-info-div {
+    margin-left: 1.5rem;
+    color: var(--gray-500);
+    margin-top: 1rem;
+    line-height: 1.5;
+    font-size: 14px;
+}
+
+#blog-card-container .writer-info-div {
+    margin: 1.5rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    padding-bottom: 1rem;
+}
+
+#blog-card-container .writer-info-div img {
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+}
+
+#blog-card-container .writer-info-div p {
+    color: var(--gray-950);
+    font-weight: 800;
+    font-size: 14px;
+}
